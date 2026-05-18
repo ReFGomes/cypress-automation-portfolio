@@ -1,0 +1,16 @@
+{
+  "nome": "Renan",
+  "senha": "123456",
+  "dia": "15",
+  "mes": "May",
+  "ano": "1989",
+  "firstName": "Renan",
+  "lastName": "Gomes",
+  "empresa": "Testers LTDA",
+  "endereco": "Rua Cypress",
+  "pais": "Canada",
+  "estado": "SP",
+  "cidade": "São Paulo",
+  "cep": "01001000",
+  "telefone": "11999999999"
+}
