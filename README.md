@@ -1,31 +1,66 @@
 # Cypress Automation Portfolio
 
-Projeto de automação E2E utilizando Cypress.
+Projeto de automação de testes E2E utilizando Cypress.
 
 ## Tecnologias utilizadas
 
 - Cypress
 - JavaScript
+- Allure Report
 - Page Objects
-- Custom Commands
 - Fixtures
+- Git/GitHub
 
-## Cenários automatizados
+## Instalação
 
-### Cadastro
-- Cadastro de novo usuário
-- Validação de email já existente
+Clone o projeto:
+git clone https://github.com/ReFGomes/cypress-automation-portfolio.git
 
-### Login
-- Login com sucesso
-- Login com senha inválida
+Entre na pasta:
+cd cypress-automation-portfolio
+
+Instale as dependências:
+npm install
+
+## Executando os testes
+
+Modo interface:
+npx cypress open
+
+Modo headless:
+npx cypress run
+
+## Relatório Allure
+
+Gerar relatório:
+npx allure generate allure-results --clean -o allure-report
+
+Abrir relatório:
+npx allure open allure-report
 
 ## Estrutura do projeto
 
-```bash
 cypress/
-├── e2e/
-├── fixtures/
-├── pages/
-├── selectors/
-└── support/
+├── e2e
+├── fixtures
+├── pages
+├── selectors
+└── support
+
+## Cenários automatizados
+
+- Cadastro de usuário
+- Login
+- Carrinho
+- Validações de erro
+- Fluxos E2E
+
+## Evidências
+
+- Screenshots automáticos
+- Vídeos automáticos
+- Relatórios Allure
+
+## Autor
+
+Renan Gomes
